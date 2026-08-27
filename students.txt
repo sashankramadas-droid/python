@@ -1,0 +1,7 @@
+|23|3|3|3|F
+S001|Alice Johnson|15|10A|92|A+
+S002|Bob Smith|14|9B|85|A
+S003|Charlie Lee|16|11C|76|B+
+S004|Diana Patel|15|10A|68|B
+S005|Ethan Brown|14|9B|48|F
+45|SHy|56|45|f|N/A
